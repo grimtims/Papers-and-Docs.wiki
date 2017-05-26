@@ -13,3 +13,5 @@ Useful papers regarding research
 # Parts
 
 [Colossal 6V 9W Solar Panel](https://www.adafruit.com/product/2747)
+[USB / DC / Solar Lithium Ion/Polymer charger](https://www.adafruit.com/product/390)
+
