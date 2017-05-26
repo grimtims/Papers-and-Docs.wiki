@@ -10,4 +10,4 @@ Useful papers regarding research
 
 ### COZIR CO2 Sensor
 
-[COZIRTM Ultra Low Power Carbon Dioxide Sensor](http://www.co2meters.com/Documentation/Datasheets/DS-GC-0010-COZIR-Ambient.pdf)
+[COZIR Ultra Low Power Carbon Dioxide Sensor](http://www.co2meters.com/Documentation/Datasheets/DS-GC-0010-COZIR-Ambient.pdf)
