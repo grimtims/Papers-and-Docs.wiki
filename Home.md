@@ -1,5 +1,4 @@
 # Papers
-Useful papers regarding research
 
 ### Batteries
 
