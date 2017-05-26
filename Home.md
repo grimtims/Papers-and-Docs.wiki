@@ -8,6 +8,8 @@ Useful papers regarding research
 
 # Datasheets
 
-### COZIR CO2 Sensor
-
 [COZIR Ultra Low Power Carbon Dioxide Sensor](http://www.co2meters.com/Documentation/Datasheets/DS-GC-0010-COZIR-Ambient.pdf)
+
+# Parts
+
+[Colossal 6V 9W Solar Panel](https://www.adafruit.com/product/2747)
